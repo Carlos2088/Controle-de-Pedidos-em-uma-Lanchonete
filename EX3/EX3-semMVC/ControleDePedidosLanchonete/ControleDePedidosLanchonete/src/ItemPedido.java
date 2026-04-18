@@ -1,0 +1,22 @@
+public class ItemPedido {
+    private Produto produto;
+    private int quantidade;
+
+    public ItemPedido(Produto produto, int quantidade) {
+        if (quantidade <= 0) {
+            throw new IllegalArgumentException("Quantidade do item deve ser maior que zero.");
+        }
+        this.produto = produto;
+        this.quantidade = quantidade;
+    }
+
+    public Produto getProduto() { return produto; }
+    public int getQuantidade() { return quantidade; }
+    public double getSubtotal() { return produto.getPreco() * quantidade; }
+
+    @Override
+    public String toString() {
+        return "ItemPedido (produto = " + produto.getNome() +
+                ", quantidade = " + quantidade + ", subtotal = R$" + getSubtotal() + ")";
+    }
+}

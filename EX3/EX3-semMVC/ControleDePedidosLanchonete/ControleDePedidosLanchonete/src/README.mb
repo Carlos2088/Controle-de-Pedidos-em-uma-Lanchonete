@@ -1,0 +1,23 @@
+Entidades:
+
+1 Produto
+2 Pedido
+3 ItemPedido
+
+
+=================================================================
+Requisito funcional:
+
+RF - 01 - adicionar varios produtos ao mesmo pedido
+RF - 02 - consultar pedidos em determinado dia
+RF - 03 - cadastrar produto: nome, descricao, preco
+RF - 04 - registrar pedidos
+RF - 05 - mostrar quanto foi faturado
+
+=================================================================
+Regras de negócio:
+
+1- calcular automaticamente o valor total
+2- nao permitir cadastrar preco negativo
+3- nao permitir cadastrar com nome vazio
+4- pedido so pode ser finalizado se estiver pelo menos 1 produto
